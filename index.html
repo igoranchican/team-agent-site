@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Team Agent</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 720px; margin: 48px auto; padding: 0 20px; line-height: 1.6; color: #1f2328; }
+  h1 { margin-bottom: 4px; }
+  .muted { color: #656d76; }
+  a { color: #0969da; }
+</style>
+</head>
+<body>
+<h1>Team Agent</h1>
+<p class="muted">Internal assistant for a small private team</p>
+
+<p>Team Agent is a private Telegram bot used by one small team for its own internal work. It is not offered to the public.</p>
+
+<h2>What it does</h2>
+<ul>
+  <li>Creates a Google Meet meeting when a team member asks for a call in the team chat, joins it and records the audio.</li>
+  <li>Turns the recording into meeting notes: key points, decisions, tasks with owners, and a transcript. The notes are saved as a Google Doc in a folder the app created.</li>
+  <li>Keeps the team's task list in a Google Sheet that the app created, and sends reminders and daily summaries to the team chat.</li>
+</ul>
+
+<h2>Google data it uses</h2>
+<p>The app asks for two Google permissions only:</p>
+<ul>
+  <li><b>Google Meet</b> (<code>meetings.space.created</code>) — to create meeting spaces for the team's calls.</li>
+  <li><b>Google Drive, app-created files only</b> (<code>drive.file</code>) — to create and update the meeting notes and the task sheet. It cannot see any other files in Drive.</li>
+</ul>
+
+<p><a href="privacy.html">Privacy policy</a></p>
+<p class="muted">Contact: scalper.cpa@gmail.com</p>
+</body>
+</html>
